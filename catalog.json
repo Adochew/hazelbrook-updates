@@ -1,0 +1,46 @@
+{
+  "version": "0.13.1",
+  "owner": "Adochew/hazelbrook-updates",
+  "base": "0.13.1",
+  "parts": {
+    "mods/brook-prologue.jar": {
+      "sha256": "9de46e76b426c0b4ec833286d3e064b0ffa131ca231cde2814848a0157f75515",
+      "bytes": 7237757,
+      "managed": true
+    },
+    "mods/brook-journey.jar": {
+      "sha256": "2a888805c372f737afa578b4bb6da532cee1fa851d83ff462c64e8db04d39c82",
+      "bytes": 21602230,
+      "managed": false
+    },
+    "mods/brook-dawn.jar": {
+      "sha256": "655cca4955dea8e420179fb8b4e9c44181683789f45044d687f07d28a786b298",
+      "bytes": 21783386,
+      "managed": false
+    },
+    "mods/brook-folio.jar": {
+      "sha256": "d79baa83edcccac1c5ecd9b1fc1ba73f4621de4a10aa10a439db9d603d2b5d6d",
+      "bytes": 40264352,
+      "managed": false
+    },
+    "mods/brook-maps.jar": {
+      "sha256": "2c1c6a5692ed8727950d5c6c29632550a0af4ee59d8cda8f453c6e73fcac5228",
+      "bytes": 36157306,
+      "managed": false
+    },
+    "mods/brook-music.jar": {
+      "sha256": "654567ac4dfca44e3067632fd3767862791e624ea021c414cbb607dd1e7577e8",
+      "bytes": 24505417,
+      "managed": false
+    },
+    "mods/brook-type.jar": {
+      "sha256": "c98d1095da422ead7330f6e6e2b6f28faaeed8bf13903bf76a5d092036ceed3f",
+      "bytes": 20025983,
+      "managed": false
+    }
+  },
+  "mrpack": "a83fb18df24a4b3bbce4d5472f0872f86eb93bd6601850f51f28f3fe3ea58883",
+  "bytes": 177015900,
+  "file": "Windows.mrpack",
+  "previous": null
+}
