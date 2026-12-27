@@ -1,13 +1,17 @@
 {
   "name": "Hazelbrook - A Borrowed Sun",
   "author": "Adochew",
-  "version": "0.13.20",
+  "version": "0.13.21",
   "description": "",
   "fileApi": "https://raw.githubusercontent.com/Adochew/hazelbrook-updates/main",
   "files": [
     {
       "path": "mods/brook-prologue.jar",
-      "hash": "5d969415f58af17ae79c7f7aa1d3a5c26bcd3108"
+      "hash": "408b329cd6d9d2f9e8a2c32ce49a94f6f673d1c6"
+    },
+    {
+      "path": "mods/brook-music.jar",
+      "hash": "fae3b3125310682740c3a3c740ea7ab26ed1a32b"
     }
   ],
   "addons": [
