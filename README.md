@@ -8,9 +8,7 @@ Minecraft Java 1.21.1 中文 RPG 地图。试玩版包含序章、第一章和�
 
 ### 安装
 
-1. 在 Windows 上用 HMCL 登录 Minecraft Java 版账号，使用 Java 21。
-2. 把 `Windows.mrpack` 直接拖进 HMCL，安装为独立实例。首次启动需要联网。
-3. 联机时请与房主使用同一版本。标题页按 **F6** 可以开启或暂停更新。
+在 Windows 上使用支持 `.mrpack` 的启动器导入 `Windows.mrpack`，选择 Java 21。首次启动需要联网，联机请与房主使用同一版本。
 
 ## English
 
@@ -22,6 +20,4 @@ A Minecraft Java 1.21.1 RPG map with Chinese in-game text. The playtest includes
 
 ### Installation
 
-1. Sign in to Minecraft Java Edition through HMCL on Windows. Use Java 21.
-2. Drag `Windows.mrpack` into HMCL and install it as a separate instance. The first launch requires an internet connection.
-3. For multiplayer, use the same pack version as the host. Press **F6** on the title screen to enable or pause updates.
+On Windows, import `Windows.mrpack` with a launcher that supports `.mrpack`. Use Java 21. The first launch requires an internet connection. For multiplayer, use the same pack version as the host.
