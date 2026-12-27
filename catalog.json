@@ -1,11 +1,11 @@
 {
-  "version": "0.13.23",
+  "version": "0.13.24",
   "owner": "Adochew/hazelbrook-updates",
   "base": "0.13.1",
   "parts": {
     "mods/brook-prologue.jar": {
-      "sha256": "98d7f228ebad00b035518ec51e8834675dd3ea642e88ec9e6877dd251d8e4fc4",
-      "bytes": 8776297,
+      "sha256": "3825cd3c6a7184401710771d25a2196a505e400ea86f77ee62baaf696d76f563",
+      "bytes": 12236212,
       "managed": true
     },
     "mods/brook-journey.jar": {
@@ -29,8 +29,8 @@
       "managed": false
     },
     "mods/brook-music.jar": {
-      "sha256": "1249fb02c7713305efe7a06d391223cd7572732ce3891bfc32db11f4813479ee",
-      "bytes": 50357782,
+      "sha256": "14e9cc26d81f422fe90bab82e1cab662ecc9b2c1aba68ba39fc42ce54b6b55cf",
+      "bytes": 50289932,
       "managed": true
     },
     "mods/brook-type.jar": {
@@ -39,8 +39,8 @@
       "managed": false
     }
   },
-  "mrpack": "c80c22b265c45c51672029d27bd212cdea37c6f240b34a009b0996b0019e516e",
-  "bytes": 204125786,
+  "mrpack": "208015a85e5ed822f0f36a909a16703a9b60c82b7cad573a43212fd9bbfaee00",
+  "bytes": 207517853,
   "file": "Windows.mrpack",
-  "previous": "0.13.22"
+  "previous": "0.13.23"
 }
